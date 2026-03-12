@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scanner - Secure Face ID</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container glass-panel">
+        <header>
+            <div class="logo-glow"></div>
+            <h1>Secure Face ID</h1>
+            <p id="status-text">Initializing parameters...</p>
+        </header>
+
+        <main>
+            <div class="video-container">
+                <div class="video-wrapper">
+                    <video id="webcam" autoplay muted playsinline></video>
+                    <canvas id="overlay"></canvas>
+                    <div class="scanning-bar" id="scanning-bar"></div>
+                </div>
+            </div>
+
+            <div class="controls">
+                <div class="action-buttons single-btn">
+                    <button id="btn-scan" class="btn primary-btn" disabled>
+                        <span class="icon">🔍</span> Start Scan
+                    </button>
+                </div>
+                
+                <div class="footer-links">
+                    <a href="edit.html" class="edit-link">⚙️ Manage Profiles</a>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Load face-api.js -->
+    <script src="https://cdn.jsdelivr.net/npm/@vladmandic/face-api/dist/face-api.js"></script>
+    <script src="scan.js"></script>
+</body>
+</html>
